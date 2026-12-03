@@ -1,0 +1,6 @@
+streamlit
+opencv-python-headless
+google-genai
+pillow
+pillow-heif
+numpy
